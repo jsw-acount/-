@@ -1,26 +1,22 @@
-# 앱프로그래밍기초 (2026-2) 개인 프로젝트 및 주차별 과제 저장소
+# Lightning Study (앱프로그래밍기초 2026-2)
 
 - **학번:** 2025136020
 - **이름:** 정승원
-- **학과:** 신구대학교 컴퓨터소프트웨어학과
-- **개인 앱 프로젝트명:** **Lightning Study** (시험 직전 대학생을 위한 AI 강의자료 압축 및 기출 모의고사 플랫폼)
-- **실행 프로젝트 루트:** [`lightning_study/`](./lightning_study/)
+- **프로젝트:** Lightning Study ([`lightning_study/`](./lightning_study/))
 
----
+## 주차별 폴더 (week02 ~ week13)
 
-## 주차별 과제 제출 및 산출물 인덱스 (02주차 ~ 13주차)
-
-| 주차 | 강의 주제 | 제출 폴더 | 핵심 산출물 |
-| :--- | :--- | :--- | :--- |
-| **02주차** | 개발환경 구성과 첫 Flutter 앱 · Hot Reload | [`과제/02주차`](./과제/02주차/README.md) | `flutter doctor -v`, 첫 앱 실행, Hot Reload 실험, 5줄 학습기록 |
-| **03주차** | 요구사항 컨텍스트와 객체지향 설계 | [`과제/03주차`](./과제/03주차/README.md) | `FEATURE_CONTEXT.md`, `lib/main.dart`, AC1~AC3 검증 |
-| **04주차** | 위젯 레이아웃과 권위 컨텍스트 | [`과제/04주차`](./과제/04주차/README.md) | 위젯 선택표, 결정 근거표, AC1~AC3 검증 |
-| **05주차** | 상태관리와 컨텍스트 구조화 | [`과제/05주차`](./과제/05주차/README.md) | `setState` 상태 기록표, `2->1->2` 검증, 인계 메모 |
-| **06주차** | 비동기 처리와 도구 컨텍스트 | [`과제/06주차`](./과제/06주차/README.md) | 비동기 상태 전환(AC1~AC5), 프롬프트 A/B 비교, 도구 계약서 |
-| **07주차** | 개인 앱 기획과 컨텍스트 엔지니어링 | [`과제/07주차`](./과제/07주차/README.md) | 개인 앱 제안서, 작업 컨텍스트 5요소, 인계 기록 |
-| **08주차** | 중간고사 (1~7주차 핵심 이해 평가) | [`과제/08주차`](./과제/08주차/README.md) | 1~7주차 핵심 개념 요약 |
-| **09주차** | 개인 프로젝트 주제 선정과 분석 | [`과제/09주차`](./과제/09주차/README.md) | 5W1H · JTBD · 유사 앱 비교 · MoSCoW · KISS/YAGNI · AC |
-| **10주차** | PRD 작성과 첫 화면 구현 | [`과제/10주차`](./과제/10주차/README.md) | 6항목 수업용 PRD, ERD(1:1:N), 첫 화면 대조 |
-| **11주차** | 상태와 데이터 · 화면의 변화 | [`과제/11주차`](./과제/11주차/README.md) | 데이터 모델, 불변식 검증, 12주차 중간발표 요약 |
-| **12주차** | 규칙과 자동화 · AI Agent 실습 | [`과제/12주차`](./과제/12주차/README.md) | `PRD.md` · `AGENTS.md` · `SKILL.md` · `IMPLEMENTATION.md` 체계 |
-| **13주차** | 내 앱을 검사하는 워크플로 (평가 과제) | [`과제/13주차`](./과제/13주차/README.md) | AAA 테스트 2사례 판정, `.agents/skills/check-my-feature/SKILL.md` |
+| 주차 | 폴더 | 주요 내용 |
+| :--- | :--- | :--- |
+| **week02** | [`week02/`](./week02/README.md) | 첫 Flutter 앱 실행, Hot Reload/Restart, 5줄 학습기록 |
+| **week03** | [`week03/`](./week03/README.md) | 객체지향 설계(`StudyGoal`), `FEATURE_CONTEXT.md`, AC1~AC3 |
+| **week04** | [`week04/`](./week04/README.md) | 위젯 선택표, 결정 근거표, AC1~AC3 |
+| **week5** | [`week5/`](./week5/README.md) | `setState` 상태 기록표, `2->1->2` 검증, 인계 메모 |
+| **week6** | [`week6/`](./week6/README.md) | 비동기 상태 전환(AC1~AC5), 프롬프트 A/B 비교, 도구 계약서 |
+| **week7** | [`week7/`](./week7/README.md) | 개인 앱 제안서, 작업 컨텍스트 5요소, 인계 기록 |
+| **week8** | [`week8/`](./week8/README.md) | 1~7주차 핵심 개념 요약 |
+| **week9** | [`week9/`](./week9/README.md) | 5W1H · JTBD · MoSCoW · KISS/YAGNI · AC |
+| **week10_myapp** | [`week10_myapp/`](./week10_myapp/README.md) | 6항목 수업용 PRD, ERD(1:1:N), 첫 화면 대조 |
+| **week11_app** | [`week11_app/`](./week11_app/README.md) | 데이터 모델, 불변식 검증, 중간발표 요약 |
+| **week12** | [`week12/`](./week12/README.md) | `PRD.md` · `AGENTS.md` · `SKILL.md` · `IMPLEMENTATION.md` 체계 |
+| **week13** | [`week13/`](./week13/README.md) | AAA 테스트 2사례 판정, `.agents/skills/check-my-feature/SKILL.md` |
